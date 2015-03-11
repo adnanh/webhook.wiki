@@ -88,11 +88,11 @@
 ## Match
 *Match rule* will evaluate to _true_, if and only if the referenced value in the `parameter` field satisfies the `type`-specific rule.
 
-*Please note:* Due to technical reasons, _number_ and _boolean_ values in the _hooks file_ must be wrapped around with a pair of quotes.
+*Please note:* Due to technical reasons, _number_ and _boolean_ values in the _match rule_ must be wrapped around with a pair of quotes.
 
 There are three different match rules:
 
-### 1. Match string
+### 1. Match value
 ```json
 {
   "match":
