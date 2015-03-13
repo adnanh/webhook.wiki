@@ -109,6 +109,7 @@ There are three different match rules:
 ```
 
 ### 2. Match regex
+For the regex syntax, check out <http://golang.org/pkg/regexp/syntax/>
 ```json
 {
   "match":
