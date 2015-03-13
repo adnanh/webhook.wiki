@@ -1,17 +1,26 @@
 # Hook examples
+This page is still work in progress. Feel free to contribute!
 
 # Incoming Github webhook
 ```json
 [
   {
-    "id": "redeploy-webhook",
-    "execute-command": "/var/scripts/redeploy-webhook.sh",
-    "command-working-directory": "/var/webhook",
+    "id": "webhook",
+    "execute-command": "/home/adnan/redeploy-go-webhook.sh",
+    "command-working-directory": "/home/adnan/go",
     "pass-arguments-to-command":
     [
       {
         "source": "payload",
         "name": "head"
+      },
+      {
+        "source": "payload",
+        "name": "pusher.name"
+      },
+      {
+        "source": "payload",
+        "name": "pusher.email"
       }
     ],
     "trigger-rule":
@@ -22,7 +31,7 @@
           "match":
           {
             "type": "payload-hash-sha1",
-            "secret": "your-secret",
+            "secret": "mysecret",
             "parameter":
             {
               "source": "header",
@@ -46,5 +55,4 @@
     }
   }
 ]
-
 ```
