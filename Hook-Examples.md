@@ -12,7 +12,7 @@ This page is still work in progress. Feel free to contribute!
     [
       {
         "source": "payload",
-        "name": "head"
+        "name": "head_commit.id"
       },
       {
         "source": "payload",
