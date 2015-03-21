@@ -57,6 +57,31 @@ This page is still work in progress. Feel free to contribute!
 ]
 ```
 
+# Incoming Bitbucket webhook
+```json
+[
+  {
+    "id": "webhook",
+    "execute-command": "/home/adnan/redeploy-go-webhook.sh",
+    "command-working-directory": "/home/adnan/go",
+    "parse-parameters-as-json":
+    [
+      {
+        "source": "payload",
+        "name": "payload"
+      }
+    ],
+    "pass-arguments-to-command":
+    [
+      {
+        "source": "payload",
+        "name": "payload.commits.0.author"
+      }
+    ]
+  }
+]
+```
+
 # Slack slash command
 ```json
 [
