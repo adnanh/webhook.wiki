@@ -1,16 +1,28 @@
 # Webhook parameters
 ```
 Usage of ./webhook:
-  -hooks="hooks.json": path to the json file containing defined hooks the webhook should serve
-  -hotreload=false: watch hooks file for changes and reload them automatically
-  -ip="": ip the webhook should serve hooks on
-  -port=9000: port the webhook should serve hooks on
-  -urlprefix="hooks": url prefix to use for served hooks (protocol://yourserver:port/PREFIX/:hook-id)
-  -verbose=false: show verbose output
-  -nopanic=false: do not panic if hooks cannot be loaded when webhook is not running in verbose mode
-  -secure=false: use HTTPS instead of HTTP
-  -cert="cert.pem": path to the HTTPS certificate pem file
-  -key="key.pem": path to the HTTPS certificate private key pem file
+  -cert string
+    	path to the HTTPS certificate pem file (default "cert.pem")
+  -header value
+    	response header to return, specified in format name=value, use multiple times to set multiple headers (default name=value)
+  -hooks string
+    	path to the json file containing defined hooks the webhook should serve (default "hooks.json")
+  -hotreload
+    	watch hooks file for changes and reload them automatically
+  -ip string
+    	ip the webhook should serve hooks on
+  -key string
+    	path to the HTTPS certificate private key pem file (default "key.pem")
+  -nopanic
+    	do not panic if hooks cannot be loaded when webhook is not running in verbose mode
+  -port int
+    	port the webhook should serve hooks on (default 9000)
+  -secure
+    	use HTTPS instead of HTTP
+  -urlprefix string
+    	url prefix to use for served hooks (protocol://yourserver:port/PREFIX/:hook-id) (default "hooks")
+  -verbose
+    	show verbose output
 ```
 
 Use any of the above specified flags to override their default behavior.
