@@ -64,18 +64,11 @@ This page is still work in progress. Feel free to contribute!
     "id": "webhook",
     "execute-command": "/home/adnan/redeploy-go-webhook.sh",
     "command-working-directory": "/home/adnan/go",
-    "parse-parameters-as-json":
-    [
-      {
-        "source": "payload",
-        "name": "payload"
-      }
-    ],
     "pass-arguments-to-command":
     [
       {
         "source": "payload",
-        "name": "payload.commits.0.author"
+        "name": "actor.username"
       }
     ]
   }
