@@ -65,7 +65,7 @@ If you are referencing values for environment, you can use `envname` property to
   "envname": "QUERY"
 }
 ``` 
-to get the HOOK_QUERY environment variable set to the `q` parameter passed in the query string.
+to get the QUERY environment variable set to the `q` parameter passed in the query string.
 
 # Special cases
 If you want to pass the entire payload as JSON string to your command you can use
