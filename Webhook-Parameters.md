@@ -5,12 +5,12 @@ Usage of ./webhook:
     	path to the HTTPS certificate pem file (default "cert.pem")
   -header value
     	response header to return, specified in format name=value, use multiple times to set multiple headers (default name=value)
-  -hooks string
-    	path to the json file containing defined hooks the webhook should serve (default "hooks.json")
+  -hooks value
+    	path to the json file containing defined hooks the webhook should serve, use multiple times to load from different files (default hooks.json)
   -hotreload
     	watch hooks file for changes and reload them automatically
   -ip string
-    	ip the webhook should serve hooks on, an IPv6 address needs to be put in brackets
+    	ip the webhook should serve hooks on (default "0.0.0.0")
   -key string
     	path to the HTTPS certificate private key pem file (default "key.pem")
   -nopanic
@@ -23,6 +23,8 @@ Usage of ./webhook:
     	url prefix to use for served hooks (protocol://yourserver:port/PREFIX/:hook-id) (default "hooks")
   -verbose
     	show verbose output
+  -version
+    	display webhook version and quit
 ```
 
 Use any of the above specified flags to override their default behavior.
