@@ -91,7 +91,7 @@ Values in the request body can be accessed in the command or to the match rule b
         "source": "payload",
         "name": "user_name"
       }
-    ]
+    ],
     "response-message": "Executing redeploy script",
     "trigger-rule":
     {
