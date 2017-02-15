@@ -101,8 +101,8 @@ Values in the request body can be accessed in the command or to the match rule b
         "value": "<YOUR-GENERATED-TOKEN>",
         "parameter":
         {
-          "source": "payload",
-          "name": "project.name"
+          "source": "header",
+          "name": "X-Gitlab-Token"
         }
       }
     }
