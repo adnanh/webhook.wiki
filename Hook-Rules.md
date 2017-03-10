@@ -86,7 +86,7 @@
 }
 ```
 ## Multi-level
-```
+```json
 {
     "and": [
     {
