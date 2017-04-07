@@ -58,6 +58,9 @@ This page is still work in progress. Feel free to contribute!
 ```
 
 ## Incoming Bitbucket webhook
+
+Bitbucket does not pass any secrets back to the webhook.  [Per their documentation](https://confluence.atlassian.com/bitbucket/manage-webhooks-735643732.html#Managewebhooks-trigger_webhookTriggeringwebhooks), in order to verify that the webhook came from Bitbucket you must whitelist the IP range `104.192.143.0/24`:
+
 ```json
 [
   {
@@ -70,7 +73,15 @@ This page is still work in progress. Feel free to contribute!
         "source": "payload",
         "name": "actor.username"
       }
-    ]
+    ],
+    "trigger-rule":
+    {
+      "match":
+      {
+        "type": "ip-whitelist",
+        "ip-range": "104.192.143.0/24"
+      }
+    }
   }
 ]
 ```
