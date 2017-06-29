@@ -233,4 +233,4 @@ __Not recommended in production due to low security__
 ```
 
 # JIRA Webhooks
-[Guide by @perfecto25](https://sites.google.com/site/mrxpalmeiras/jira/jira-webhooks)
+[Guide by @perfecto25](https://sites.google.com/site/mrxpalmeiras/notes/jira-webhooks)
