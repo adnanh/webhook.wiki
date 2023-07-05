@@ -218,7 +218,7 @@ Validate the HMAC of the payload using the SHA256 hash and the given *secret*.
     "parameter":
     {
       "source": "header",
-      "name": "X-Signature"
+      "name": "X-Hub-Signature-256"
     }
   }
 }
